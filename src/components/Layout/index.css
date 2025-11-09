@@ -1,0 +1,25 @@
+.layout-container {
+  display: flex;
+  background-color: #f0f0f0;
+  padding: 20px;
+  gap: 20px;
+}
+
+.left-navbar,
+.right-navbar,
+.content {
+  background-color: #cbd5e1;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+.content {
+  background-color: #e2e8f0;
+}
+.left-navbar ul {
+  list-style-type: none;
+  padding: 0;
+}

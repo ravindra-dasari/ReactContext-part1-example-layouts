@@ -1,0 +1,12 @@
+.configuration-container {
+  background-color: #475569;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.checkbox-container {
+  margin-top: 10px;
+}
